@@ -8,6 +8,22 @@ I build web products, integrate services, and support the infrastructure behind 
 
 [Personal portfolio](https://karanrana.co.in/) · [LinkedIn](https://www.linkedin.com/in/karanrana7) · [Kailasam](https://kailasam.dev/) · [Email](mailto:krican07@gmail.com)
 
+## Featured engineering projects
+
+### [EventLedger](https://github.com/KaranRana21/EventLedger)
+
+TypeScript and SQLite usage-credit infrastructure prototype: signed event ingestion, double-entry postings, idempotency, transactional outbox, fenced worker retries and tenant-scoped reconciliation.
+
+- **Engineering evidence:** [architecture and decisions](https://github.com/KaranRana21/EventLedger/blob/main/docs/ENGINEERING.md), [API](https://github.com/KaranRana21/EventLedger/blob/main/docs/API.md), [passing CI](https://github.com/KaranRana21/EventLedger/actions/runs/52799594557).
+- Ten automated tests plus hosted browser acceptance. Synthetic credits and demo identities; no real payments or production deployment.
+
+### [CloudShift](https://github.com/KaranRana21/CloudShift)
+
+Python migration control plane prototype: dependency-aware staging, SHA-256 validation, idempotent retries, guarded cutover, rollback and tamper-evident audit history.
+
+- **Engineering evidence:** [architecture](https://github.com/KaranRana21/CloudShift/blob/main/docs/architecture.md), [AWS runbook](https://github.com/KaranRana21/CloudShift/blob/main/docs/aws-runbook.md), [passing CI](https://github.com/KaranRana21/CloudShift/actions/runs/52799580459).
+- Twelve automated tests, browser acceptance and Terraform validation. Local synthetic workloads; AWS adapter implemented and tested with fake clients, not provisioned.
+
 ## Selected public work
 
 ### [Kailasam Webcraft](https://github.com/KaranRana21/kailasam-webcraft)
