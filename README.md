@@ -1,77 +1,53 @@
-<p align="center">
-  <img src="./assets/github-hero.svg" alt="Karan Rana — Full-stack engineer and systems builder" width="100%" />
-</p>
+<img src="./assets/github-hero.svg" width="100%" alt="Karan Rana — Software engineer. Frontend, backend integrations and web infrastructure." />
 
-<p align="center">
-  <a href="https://kailasam.dev"><strong>Portfolio</strong></a>
-  &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/karanrana7"><strong>LinkedIn</strong></a>
-  &nbsp;·&nbsp;
-  <a href="mailto:krican07@gmail.com"><strong>Email</strong></a>
-</p>
+# Karan Rana
 
-## Engineering beyond the interface
+Software engineer and technical coordinator based in India. B.Tech in Computer Science & Engineering (2021).
 
-I’m a full-stack developer and technical coordinator who takes products from ambiguous idea to dependable production system. My work spans **React and Next.js interfaces, Node.js services, API integrations, AWS infrastructure, automation, and high-traffic web operations**.
+I build web products, integrate services, and support the infrastructure behind them — from React/Next.js and WordPress/Gutenberg to APIs, databases, Linux hosting, migrations, and release coordination.
 
-I care about the parts users notice—speed, clarity, polish—and the parts they should never have to notice: deployment discipline, observability, security, recovery, and maintainability.
+[Personal portfolio](https://karanrana.co.in/) · [LinkedIn](https://www.linkedin.com/in/karanrana7) · [Kailasam](https://kailasam.dev/) · [Email](mailto:krican07@gmail.com)
 
-Currently building **[Kailasam](https://kailasam.dev)**: a product studio for uncommon websites, applications, and AI-powered experiences.
+## Selected public work
 
-<table>
-<tr>
-<td width="50%" valign="top">
+### [Kailasam Webcraft](https://github.com/KaranRana21/kailasam-webcraft)
 
-### P2P trading system
+Open-source design-engineering skill for agent-assisted website development. Documents responsive art direction, accessibility, performance, and release QA.
 
-**[Telegram P2P USDT Bot](https://github.com/KaranRana21/telegram-p2p-usdt-bot-new)**
+- **Engineering evidence:** [skill source](https://github.com/KaranRana21/kailasam-webcraft/tree/main/skills/kailasam-webcraft), [validation workflow](https://github.com/KaranRana21/kailasam-webcraft/actions), [maintainer playbook](https://github.com/KaranRana21/kailasam-webcraft/blob/main/docs/MAINTAINER-PLAYBOOK.md).
+- MIT-licensed; deterministic package validator and documented contribution process.
 
-A Node.js and Telegraf trading workflow with order matching, internal escrow states, MongoDB persistence, and blockchain-ledger integration.
+### [Personal portfolio](https://github.com/KaranRana21/resume)
 
-`Node.js` `Telegraf` `MongoDB` `Tatum`
+Interactive personal site with a custom WebGL scene, scroll-driven motion, keyboard controls, reduced-motion support and a Canvas 2D fallback.
 
-</td>
-<td width="50%" valign="top">
+- **Engineering evidence:** [source code](https://github.com/KaranRana21/resume), [design and fallback decisions](https://github.com/KaranRana21/resume/blob/main/DESIGN.md), [portfolio website](https://karanrana.co.in/).
+- HTML, CSS, JavaScript and GSAP.
 
-### Conversational automation
+### [WhatsApp scheduling assistant](https://github.com/KaranRana21/whatsapp-chatbot)
 
-**[WhatsApp AI Assistant](https://github.com/KaranRana21/whatsapp-chatbot)**
+Node.js prototype that converts conversational meeting requests into downloadable calendar invitations through a Twilio webhook.
 
-An intent-aware WhatsApp assistant combining knowledge retrieval, automated scheduling, and practical messaging workflows.
+- **Engineering evidence:** [architecture, setup, and limitations](https://github.com/KaranRana21/whatsapp-chatbot#readme).
+- Express, MongoDB, Gemini and ICS. Production hardening and automated end-to-end testing remain open.
 
-`Node.js` `Express` `OpenAI` `WhatsApp`
+## Technical scope
 
-</td>
-</tr>
-</table>
+| Area | Tools and experience |
+| --- | --- |
+| Frontend | JavaScript, React, Next.js, HTML/CSS, Tailwind, Gutenberg |
+| Backend and data | Node.js, Express, REST APIs, integrations, MySQL, MongoDB |
+| Platforms | Linux, Nginx, Apache, AWS EC2/S3, WordPress, WooCommerce |
+| Delivery | Git, CI/CD, DNS/SSL, migrations, performance, QA, team coordination |
 
-## What I bring to production
+## Current engineering focus
 
-| Product engineering | Platforms and operations |
-|---|---|
-| React, Next.js, JavaScript, Tailwind CSS | AWS EC2, S3, RDS, CloudFront |
-| Node.js, Express, REST APIs, authentication | Nginx, Apache, Linux, CI/CD |
-| MongoDB, MySQL, Supabase | DNS, SSL, SMTP, monitoring and recovery |
-| AI assistants, workflow automation, integrations | WordPress engineering, WooCommerce, performance |
+- **TypeScript and backend correctness:** typed contracts, database transactions, idempotency, authorization and integration tests.
+- **Platform reliability:** migration orchestration, safe retries, recovery, infrastructure as code and observability.
+- **Applied AI:** evidence-grounded retrieval, human approval boundaries, evals and practical automation.
 
-## Proof, not buzzwords
+I distinguish professional work from personal experiments, and tested behavior from proposed architecture. Project READMEs document setup, verification evidence, limitations, and remaining production gaps where applicable.
 
-- Shipped and supported **100+ web deployments** across development and infrastructure work.
-- Managed a portfolio of **80+ production websites** with uptime, security, backups, performance, and incident response under one operational process.
-- Built migration plans spanning websites, DNS, email, databases, and hosting with minimal downtime.
-- Improved slow or compromised systems through caching, database tuning, malware remediation, and infrastructure changes.
-- Translate business goals into scoped technical work, clear communication, QA, and reliable releases.
+Interested in software engineering, full-stack, platform engineering and applied AI roles where product delivery, technical ownership and operational reliability matter.
 
-## How I work
-
-```text
-Understand the constraint → design the smallest sound system
-→ ship it cleanly → observe it in production → keep improving
-```
-
-I’m interested in ambitious product teams, difficult integrations, performance-sensitive builds, and systems that need a developer who stays accountable after launch.
-
-<p align="center">
-  <strong>Have a hard problem worth building?</strong><br/>
-  <a href="mailto:krican07@gmail.com">Let’s talk</a>
-</p>
+[View repositories](https://github.com/KaranRana21?tab=repositories) · [Connect on LinkedIn](https://www.linkedin.com/in/karanrana7)
