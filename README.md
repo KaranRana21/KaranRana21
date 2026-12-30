@@ -24,6 +24,13 @@ Python migration control plane prototype: dependency-aware staging, SHA-256 vali
 - **Engineering evidence:** [architecture](https://github.com/KaranRana21/CloudShift/blob/main/docs/architecture.md), [AWS runbook](https://github.com/KaranRana21/CloudShift/blob/main/docs/aws-runbook.md), [passing CI](https://github.com/KaranRana21/CloudShift/actions/runs/52799580459).
 - Twelve automated tests, browser acceptance and Terraform validation. Local synthetic workloads; AWS adapter implemented and tested with fake clients, not provisioned.
 
+### [OpsPilot](https://github.com/KaranRana21/OpsPilot)
+
+Python and FastAPI incident-triage assistant: tenant-scoped retrieval, cited evidence, deterministic policy, human approval, allowlisted sandbox diagnostics and audit logging.
+
+- **Engineering evidence:** [architecture](https://github.com/KaranRana21/OpsPilot/blob/main/docs/architecture.md), [evaluation results](https://github.com/KaranRana21/OpsPilot/blob/main/docs/evaluation-result.json), [passing CI](https://github.com/KaranRana21/OpsPilot/actions/runs/52824034622).
+- 18 automated tests, 24 authored offline evaluation cases and hosted browser acceptance. Synthetic data and simulated diagnostics; optional live model integration remains untested.
+
 ## Selected public work
 
 ### [Kailasam Webcraft](https://github.com/KaranRana21/kailasam-webcraft)
