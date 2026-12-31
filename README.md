@@ -1,76 +1,87 @@
-<img src="./assets/github-hero.svg" width="100%" alt="Karan Rana — Software engineer. Frontend, backend integrations and web infrastructure." />
+<img src="./assets/github-hero.svg" width="100%" alt="Karan Rana — Full-stack systems, applied AI and forward deployed engineering" />
 
-# Karan Rana
+<p align="center">
+  <a href="https://karanrana.co.in/"><b>Portfolio</b></a> &nbsp; / &nbsp;
+  <a href="https://www.linkedin.com/in/karanrana7"><b>LinkedIn</b></a> &nbsp; / &nbsp;
+  <a href="https://kailasam.dev/"><b>Kailasam</b></a> &nbsp; / &nbsp;
+  <a href="mailto:krican07@gmail.com"><b>Contact</b></a>
+</p>
 
-Software engineer and technical coordinator based in India. B.Tech in Computer Science & Engineering (2021).
+## From product requirements to running systems.
 
-I build web products, integrate services, and support the infrastructure behind them — from React/Next.js and WordPress/Gutenberg to APIs, databases, Linux hosting, migrations, and release coordination.
+I'm a software engineer working across application development, backend integrations and web infrastructure. My professional background spans customer-facing web products, API integrations, hosting, migrations, release coordination and team leadership.
 
-[Personal portfolio](https://karanrana.co.in/) · [LinkedIn](https://www.linkedin.com/in/karanrana7) · [Kailasam](https://kailasam.dev/) · [Email](mailto:krican07@gmail.com)
+My engineering portfolio extends that experience into **transactional backend systems, applied AI, infrastructure automation and customer-oriented technical delivery**. I care about correctness, operational reliability and making complex systems usable.
 
-## Featured engineering projects
+**Target roles:** Full-Stack Engineer · Applied AI / ML Engineering · Forward Deployed Engineer
 
-### [EventLedger](https://github.com/KaranRana21/EventLedger)
+## 01 / Selected systems
 
-TypeScript and SQLite usage-credit infrastructure prototype: signed event ingestion, double-entry postings, idempotency, transactional outbox, fenced worker retries and tenant-scoped reconciliation.
+### [OpsPilot ↗](https://github.com/KaranRana21/OpsPilot) — AI incident intelligence
 
-- **Engineering evidence:** [architecture and decisions](https://github.com/KaranRana21/EventLedger/blob/main/docs/ENGINEERING.md), [API](https://github.com/KaranRana21/EventLedger/blob/main/docs/API.md), [passing CI](https://github.com/KaranRana21/EventLedger/actions/runs/52799594557).
-- Ten automated tests plus hosted browser acceptance. Synthetic credits and demo identities; no real payments or production deployment.
+Evidence-grounded incident triage with tenant-local retrieval, citation validation, deterministic action policy, human approval and sandbox execution.
 
-### [CloudShift](https://github.com/KaranRana21/CloudShift)
+`Python` `FastAPI` `SQLite` `BM25` `LLM APIs` `Playwright`
 
-Python migration control plane prototype: dependency-aware staging, SHA-256 validation, idempotent retries, guarded cutover, rollback and tamper-evident audit history.
+**18 automated tests · 24/24 authored offline evaluations · browser acceptance passed**
 
-- **Engineering evidence:** [architecture](https://github.com/KaranRana21/CloudShift/blob/main/docs/architecture.md), [AWS runbook](https://github.com/KaranRana21/CloudShift/blob/main/docs/aws-runbook.md), [passing CI](https://github.com/KaranRana21/CloudShift/actions/runs/52799580459).
-- Twelve automated tests, browser acceptance and Terraform validation. Local synthetic workloads; AWS adapter implemented and tested with fake clients, not provisioned.
+[Architecture](https://github.com/KaranRana21/OpsPilot/blob/main/docs/architecture.md) · [Customer delivery](https://github.com/KaranRana21/OpsPilot/blob/main/docs/fde-delivery.md) · [CI evidence](https://github.com/KaranRana21/OpsPilot/actions/runs/52824034622)
 
-### [OpsPilot](https://github.com/KaranRana21/OpsPilot)
+### [EventLedger ↗](https://github.com/KaranRana21/EventLedger) — event-driven usage infrastructure
 
-Python and FastAPI incident-triage assistant: tenant-scoped retrieval, cited evidence, deterministic policy, human approval, allowlisted sandbox diagnostics and audit logging.
+Signed event ingestion, double-entry ledger, idempotent transactions, transactional outbox, fenced worker retries and tenant-scoped reconciliation.
 
-- **Engineering evidence:** [architecture](https://github.com/KaranRana21/OpsPilot/blob/main/docs/architecture.md), [evaluation results](https://github.com/KaranRana21/OpsPilot/blob/main/docs/evaluation-result.json), [passing CI](https://github.com/KaranRana21/OpsPilot/actions/runs/52824034622).
-- 18 automated tests, 24 authored offline evaluation cases and hosted browser acceptance. Synthetic data and simulated diagnostics; optional live model integration remains untested.
+`TypeScript` `Node.js` `SQLite` `REST` `Playwright`
 
-## Selected public work
+**10 automated tests · browser acceptance passed**
 
-### [Kailasam Webcraft](https://github.com/KaranRana21/kailasam-webcraft)
+[Engineering decisions](https://github.com/KaranRana21/EventLedger/blob/main/docs/ENGINEERING.md) · [API](https://github.com/KaranRana21/EventLedger/blob/main/docs/API.md) · [CI evidence](https://github.com/KaranRana21/EventLedger/actions/runs/52799594557)
 
-Open-source design-engineering skill for agent-assisted website development. Documents responsive art direction, accessibility, performance, and release QA.
+### [CloudShift ↗](https://github.com/KaranRana21/CloudShift) — migration orchestration
 
-- **Engineering evidence:** [skill source](https://github.com/KaranRana21/kailasam-webcraft/tree/main/skills/kailasam-webcraft), [validation workflow](https://github.com/KaranRana21/kailasam-webcraft/actions), [maintainer playbook](https://github.com/KaranRana21/kailasam-webcraft/blob/main/docs/MAINTAINER-PLAYBOOK.md).
-- MIT-licensed; deterministic package validator and documented contribution process.
+Dependency-aware migration staging, SHA-256 integrity checks, guarded cutover, rollback, safe retries and tamper-evident audit history.
 
-### [Personal portfolio](https://github.com/KaranRana21/resume)
+`Python` `AWS SDK` `Terraform` `SQLite`
 
-Interactive personal site with a custom WebGL scene, scroll-driven motion, keyboard controls, reduced-motion support and a Canvas 2D fallback.
+**12 automated tests · browser acceptance · Terraform validation passed**
 
-- **Engineering evidence:** [source code](https://github.com/KaranRana21/resume), [design and fallback decisions](https://github.com/KaranRana21/resume/blob/main/DESIGN.md), [portfolio website](https://karanrana.co.in/).
-- HTML, CSS, JavaScript and GSAP.
+[Architecture](https://github.com/KaranRana21/CloudShift/blob/main/docs/architecture.md) · [AWS runbook](https://github.com/KaranRana21/CloudShift/blob/main/docs/aws-runbook.md) · [CI evidence](https://github.com/KaranRana21/CloudShift/actions/runs/52799580459)
 
-### [WhatsApp scheduling assistant](https://github.com/KaranRana21/whatsapp-chatbot)
+## 02 / Engineering toolkit
 
-Node.js prototype that converts conversational meeting requests into downloadable calendar invitations through a Twilio webhook.
+**Application engineering**
 
-- **Engineering evidence:** [architecture, setup, and limitations](https://github.com/KaranRana21/whatsapp-chatbot#readme).
-- Express, MongoDB, Gemini and ICS. Production hardening and automated end-to-end testing remain open.
+`JavaScript` `TypeScript` `React` `Next.js` `Node.js` `Express` `Python` `FastAPI` `PHP` `Tailwind CSS`
 
-## Technical scope
+**Data & backend systems**
 
-| Area | Tools and experience |
-| --- | --- |
-| Frontend | JavaScript, React, Next.js, HTML/CSS, Tailwind, Gutenberg |
-| Backend and data | Node.js, Express, REST APIs, integrations, MySQL, MongoDB |
-| Platforms | Linux, Nginx, Apache, AWS EC2/S3, WordPress, WooCommerce |
-| Delivery | Git, CI/CD, DNS/SSL, migrations, performance, QA, team coordination |
+`PostgreSQL` `MySQL` `MongoDB` `SQLite` `REST APIs` · transactions, authorization, webhooks, idempotency
 
-## Current engineering focus
+**Applied AI**
 
-- **TypeScript and backend correctness:** typed contracts, database transactions, idempotency, authorization and integration tests.
-- **Platform reliability:** migration orchestration, safe retries, recovery, infrastructure as code and observability.
-- **Applied AI:** evidence-grounded retrieval, human approval boundaries, evals and practical automation.
+LLM integration · lexical retrieval / BM25 · grounded generation · structured outputs · offline evaluations · human-in-the-loop workflows
 
-I distinguish professional work from personal experiments, and tested behavior from proposed architecture. Project READMEs document setup, verification evidence, limitations, and remaining production gaps where applicable.
+**Infrastructure & quality**
 
-Interested in software engineering, full-stack, platform engineering and applied AI roles where product delivery, technical ownership and operational reliability matter.
+`Linux` `AWS EC2 / S3` `Nginx` `Apache` `Docker` `Terraform` `GitHub Actions` `Playwright` · migrations, DNS/TLS, performance, release QA
 
-[View repositories](https://github.com/KaranRana21?tab=repositories) · [Connect on LinkedIn](https://www.linkedin.com/in/karanrana7)
+**Forward deployed delivery**
+
+Requirements discovery · solution design · integration · stakeholder communication · acceptance criteria · rollout planning · technical ownership
+
+## 03 / More work
+
+- **[Kailasam Webcraft](https://github.com/KaranRana21/kailasam-webcraft)** — open-source agent-assisted design engineering toolkit with deterministic validation.
+- **[Personal portfolio](https://github.com/KaranRana21/resume)** — WebGL, motion, accessibility and progressive fallbacks.
+- **[WhatsApp scheduling assistant](https://github.com/KaranRana21/whatsapp-chatbot)** — conversational scheduling with Twilio, Gemini and calendar integration.
+
+<details>
+<summary><b>Verification scope & engineering boundaries</b></summary>
+
+The three featured systems are personal engineering projects using synthetic workloads and local demo identities. Linked CI runs verify the stated test results. CloudShift's AWS adapter uses fake clients; real infrastructure was not provisioned. OpsPilot's live model integration is untested; its offline evaluations are authored fixtures, not independent ML benchmarks. EventLedger does not process real payments. Production authentication and deployment remain future work. Professional experience and portfolio evidence are distinct.
+
+</details>
+
+---
+
+<p align="center"><b>Build useful products. Design reliable systems. Deliver measurable outcomes.</b></p>
